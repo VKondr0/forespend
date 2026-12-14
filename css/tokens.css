@@ -1,0 +1,104 @@
+:root {
+    color-scheme: light;
+
+    --bg: #f4f5ef;
+    --surface: #ffffff;
+    --surface-alt: #ebeee5;
+    --hover: #eff2eb;
+    --border: #dde3d8;
+
+    --text: #1a211e;
+    --muted: #526158;
+    --accent: #245744;
+    --accent-soft: #e3ede5;
+
+    --green: #24734c;
+    --green-soft: #e4f2e8;
+    --red: #b63838;
+    --red-soft: #fbe9e7;
+    --orange: #916016;
+    --orange-soft: #fbefd7;
+
+    --forest: #183c32;
+    --lime: #ddef9c;
+    --hero-text: #ffffff;
+    --hero-muted: #c6d6cc;
+
+    --chart-line: #287654;
+    --chart-secondary: #6966b8;
+    --chart-grid: #e3e8df;
+
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Helvetica, Arial, sans-serif;
+
+    --radius-sm: 8px;
+    --radius: 14px;
+    --radius-lg: 22px;
+
+    --shadow: 0 4px 18px rgba(26, 33, 30, 0.04);
+    --shadow-lg: 0 20px 60px rgba(26, 33, 30, 0.15);
+
+    --sidebar-width: 232px;
+    --header-height: 76px;
+    --transition: 160ms ease;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg: #111814;
+    --surface: #1a2420;
+    --surface-alt: #222f28;
+    --hover: #29372f;
+    --border: #34433b;
+
+    --text: #edf1ea;
+    --muted: #a7b6aa;
+    --accent: #ddef9c;
+    --accent-soft: #304132;
+
+    --green: #8bdfa9;
+    --green-soft: #203e2b;
+    --red: #ff9690;
+    --red-soft: #492b2a;
+    --orange: #f1c77b;
+    --orange-soft: #443824;
+
+    --chart-line: #a7df9e;
+    --chart-secondary: #b1acef;
+    --chart-grid: #34433b;
+
+    --shadow: none;
+    --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]):not([data-theme="dark"]) {
+        color-scheme: dark;
+
+        --bg: #111814;
+        --surface: #1a2420;
+        --surface-alt: #222f28;
+        --hover: #29372f;
+        --border: #34433b;
+
+        --text: #edf1ea;
+        --muted: #a7b6aa;
+        --accent: #ddef9c;
+        --accent-soft: #304132;
+
+        --green: #8bdfa9;
+        --green-soft: #203e2b;
+        --red: #ff9690;
+        --red-soft: #492b2a;
+        --orange: #f1c77b;
+        --orange-soft: #443824;
+
+        --chart-line: #a7df9e;
+        --chart-secondary: #b1acef;
+        --chart-grid: #34433b;
+
+        --shadow: none;
+        --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+}

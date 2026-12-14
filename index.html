@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<!--
+    Author: Vitalii Kondratiuk
+    Course: BMIS 235
+    Final Project
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Vitalii Kondratiuk">
+    <meta name="description" content="A tool for planning expenses and future balances.">
+
+    <title>Forespend</title>
+
+    <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/presentation.css">
+</head>
+<body class="project-page">
+
+    <header class="project-header">
+        <div class="project-container header-inner">
+
+            <a class="project-brand" href="index.html">
+                <img src="assets/logo.svg" alt="">
+                <span>forespend<span class="brand-dot">.</span></span>
+            </a>
+
+            <nav class="project-nav" aria-label="Project navigation">
+                <a href="#problem">The problem</a>
+                <a href="#solution">The solution</a>
+                <a href="#testing">Testing</a>
+
+                <a href="app.html" class="btn btn-primary">
+                    Open app
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="project-container">
+
+        <section id="problem" class="project-section">
+
+            <div class="project-kicker">
+                <span>BMIS 235 Final Project</span>
+                <span>December 2026</span>
+            </div>
+
+            <div class="section-number">01 / The problem</div>
+
+            <h1>Planning ahead.</h1>
+
+            <div class="problem-list">
+
+                <div class="problem-row">
+                    <h3>The problem</h3>
+                    <p>
+                        A lot of students check their bank balance
+                        before buying something but don't always think
+                        about upcoming expenses. It's hard to know
+                        how much you can actually spend.
+                    </p>
+                </div>
+
+                <div class="problem-row">
+                    <h3>How I found it</h3>
+                    <p>
+                        I've had this problem myself. I also interviewed
+                        three friends for another class and found out
+                        they had similar problems with spending,
+                        keeping track of bills and saving money.
+                    </p>
+                </div>
+
+                <div class="problem-row">
+                    <h3>What "fixed" looks like</h3>
+                    <p>
+                        Someone can enter their income and expenses,
+                        see how much they can spend and check if a
+                        purchase will leave them short on money later.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="solution" class="project-section">
+
+            <div class="section-number">02 / The solution</div>
+
+            <div class="solution-hero">
+
+                <div class="solution-copy">
+
+                    <div class="solution-label">
+                        <span class="live-dot"></span>
+                        Forespend
+                    </div>
+
+                    <h2>See the impact before you spend.</h2>
+
+                    <p>
+                        Forespend uses your current balance, income
+                        and expenses to estimate how much money
+                        you'll have in the future.
+                    </p>
+
+                    <p>
+                        You can see what happens if you make a
+                        purchase, spend more than usual or get
+                        paid later than expected.
+                    </p>
+
+                    <div class="solution-actions">
+
+                        <a href="app.html" class="launch-button">
+                            Open Forespend
+                            <span aria-hidden="true">&nearr;</span>
+                        </a>
+
+                        <a href="presentation.html"
+                           class="presentation-button">
+                            Presentation
+                        </a>
+
+                    </div>
+
+                    <p class="solution-note">
+                        No account or bank connection required.
+                    </p>
+
+                </div>
+
+                <div class="solution-visual" aria-hidden="true">
+
+                    <div class="visual-header">
+                        <span>Financial outlook</span>
+                        <span>30 days</span>
+                    </div>
+
+                    <div class="visual-title">
+                        Balance forecast
+                    </div>
+
+                    <svg viewBox="0 0 400 200">
+
+                        <defs>
+                            <linearGradient id="graph-fill"
+                                            x1="0" y1="0"
+                                            x2="0" y2="1">
+
+                                <stop offset="0%"
+                                      stop-color="#ddef9c"
+                                      stop-opacity="0.18"/>
+
+                                <stop offset="100%"
+                                      stop-color="#ddef9c"
+                                      stop-opacity="0"/>
+
+                            </linearGradient>
+                        </defs>
+
+                        <g stroke="#ffffff"
+                           stroke-opacity="0.12"
+                           stroke-dasharray="4 5">
+
+                            <line x1="0" y1="30" x2="400" y2="30"/>
+                            <line x1="0" y1="75" x2="400" y2="75"/>
+                            <line x1="0" y1="120" x2="400" y2="120"/>
+                            <line x1="0" y1="165" x2="400" y2="165"/>
+
+                        </g>
+
+                        <path d="M0 48 L45 61 L90 78 L120 145
+                                 L170 160 L171 40 L220 56 L260 84
+                                 L300 108 L301 20 L350 35 L400 48
+                                 L400 200 L0 200 Z"
+                              fill="url(#graph-fill)"/>
+
+                        <path d="M0 48 L45 61 L90 78 L120 145
+                                 L170 160 L171 40 L220 56 L260 84
+                                 L300 108 L301 20 L350 35 L400 48"
+                              fill="none"
+                              stroke="#ddef9c"
+                              stroke-width="3"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"/>
+
+                        <path d="M0 63 L45 76 L90 93 L120 160
+                                 L170 175 L171 55 L220 71 L260 99
+                                 L300 123 L301 35 L350 50 L400 63"
+                              fill="none"
+                              stroke="#ffffff"
+                              stroke-opacity="0.45"
+                              stroke-width="2"
+                              stroke-dasharray="6 5"
+                              stroke-linejoin="round"/>
+
+                        <circle cx="170" cy="160" r="5"
+                                fill="#ddef9c"/>
+
+                    </svg>
+
+                    <div class="visual-legend">
+
+                        <span>
+                            <i></i>
+                            Current plan
+                        </span>
+
+                        <span>
+                            <i class="secondary-dot"></i>
+                            Simulation
+                        </span>
+
+                    </div>
+
+                    <p class="visual-caption">
+                        Example forecast
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="project-feature">
+                    <span class="feature-number">01</span>
+                    <h3>Budget planning</h3>
+                    <p>
+                        See how much you can spend each day or
+                        week based on your income and expenses.
+                    </p>
+                </article>
+
+                <article class="project-feature">
+                    <span class="feature-number">02</span>
+                    <h3>Cash flow forecast</h3>
+                    <p>
+                        Check your future balance for up to a year
+                        and see when you might run low on money.
+                    </p>
+                </article>
+
+                <article class="project-feature">
+                    <span class="feature-number">03</span>
+                    <h3>Purchase simulator</h3>
+                    <p>
+                        Check if you can afford something before
+                        you actually buy it.
+                    </p>
+                </article>
+
+                <article class="project-feature">
+                    <span class="feature-number">04</span>
+                    <h3>Financial scenarios</h3>
+                    <p>
+                        Try different spending plans or see what
+                        happens if your paycheck is delayed.
+                    </p>
+                </article>
+
+                <article class="project-feature">
+                    <span class="feature-number">05</span>
+                    <h3>Calendar and goals</h3>
+                    <p>
+                        Keep track of upcoming payments and
+                        figure out how much to save for a goal.
+                    </p>
+                </article>
+
+                <article class="project-feature">
+                    <span class="feature-number">06</span>
+                    <h3>Recovery plan</h3>
+                    <p>
+                        See what you could change if your
+                        forecast shows you're running out of money.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="testing" class="project-section">
+
+            <div class="section-number">03 / Did it work?</div>
+
+            <h2 class="project-heading">
+                Testing and improvements
+            </h2>
+
+            <div class="testing-card">
+
+                <div class="problem-row">
+                    <h3>How it was used, and by whom</h3>
+                    <p>
+                        I tested Forespend using examples of income,
+                        bills and everyday expenses. I tried different
+                        spending plans and purchases to see how they
+                        would affect my future balance.
+                    </p>
+                </div>
+
+                <div class="problem-row">
+                    <h3>Did it fix the problem? How do you know?</h3>
+                    <p>
+                        Yes, it worked the way I expected. I could
+                        see how much money I'd have left after
+                        upcoming expenses and whether I could
+                        afford a purchase. It's information I
+                        wouldn't get from just checking my bank balance.
+                    </p>
+                </div>
+
+                <div class="problem-row">
+                    <h3>What I changed after testing</h3>
+                    <p>
+                        I added an interactive chart and a calendar
+                        to make the forecast easier to understand.
+                        I also split the JavaScript into smaller
+                        files because it was getting harder to
+                        manage everything in one file.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-bottom">
+
+            <div>
+                <h2>Try it yourself.</h2>
+                <p>
+                    Enter your own numbers or start with the demo data.
+                </p>
+            </div>
+
+            <a href="app.html" class="btn btn-primary">
+                Open Forespend &nearr;
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="project-footer">
+
+        <div class="project-container footer-inner">
+
+            <div>
+                <strong>Vitalii Kondratiuk</strong>
+                <p>BMIS 235 Final Project</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="app.html">Application</a>
+                <a href="presentation.html">Presentation</a>
+                <span>December 2026</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

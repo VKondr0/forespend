@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Vitalii Kondratiuk">
+    <meta name="description" content="Plan your finances and see the impact before you spend.">
+
+    <title>Forespend</title>
+
+    <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+    <a href="#page" id="skip-content" class="skip-link" hidden>Skip to content</a>
+
+    <section id="setup" class="setup-screen" hidden>
+
+        <div class="setup-card">
+
+            <a class="brand" href="index.html">
+                <img src="assets/logo.svg" alt="">
+                <span class="brand-name">forespend<span>.</span></span>
+            </a>
+
+            <div class="eyebrow">Your plan</div>
+
+            <h1>Let's get started.</h1>
+
+            <p>
+                Start with what you have today.
+                You can always change your plan later.
+            </p>
+
+            <form id="setup-form">
+
+                <div class="field">
+
+                    <label for="setup-balance">
+                        Current balance
+                    </label>
+
+                    <input id="setup-balance"
+                           name="balance"
+                           type="number"
+                           step="0.01"
+                           placeholder="800.00"
+                           required>
+
+                    <small>Leave out money you’ve already set aside.</small>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="setup-daily">
+                        Estimated daily spending
+                    </label>
+
+                    <input id="setup-daily"
+                           name="daily"
+                           type="number"
+                           min="0"
+                           step="0.01"
+                           value="20"
+                           required>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="setup-reserve">
+                        Safety reserve
+                    </label>
+
+                    <input id="setup-reserve"
+                           name="reserve"
+                           type="number"
+                           min="0"
+                           step="0.01"
+                           value="100"
+                           required>
+
+                    <small>Money you want to keep aside.</small>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="setup-currency">Currency</label>
+
+                    <select id="setup-currency" name="currency">
+
+                        <option value="USD">USD - US Dollar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="GBP">GBP - British Pound</option>
+                        <option value="CAD">CAD - Canadian Dollar</option>
+                        <option value="AUD">AUD - Australian Dollar</option>
+                        <option value="CHF">CHF - Swiss Franc</option>
+                        <option value="PLN">PLN - Polish Zloty</option>
+                        <option value="UAH">UAH - Ukrainian Hryvnia</option>
+
+                    </select>
+
+                </div>
+
+                <p id="setup-error"
+                   class="field-error"
+                   role="alert"></p>
+
+                <button type="submit"
+                        class="btn btn-primary full-width">
+
+                    Create my plan
+
+                </button>
+
+                <button type="button"
+                        class="btn btn-secondary full-width"
+                        data-action="demo">
+
+                    Try with demo data
+
+                </button>
+
+                <button type="button" class="btn btn-ghost full-width" data-action="import">Import backup</button>
+
+                <div class="setup-recovery" id="setup-recovery" hidden>
+                    <button type="button" class="btn btn-ghost btn-small" data-action="reset">Reset saved data</button>
+                    <button type="button" class="btn btn-ghost btn-small" data-action="reload">Reload</button>
+                </div>
+
+                <a href="presentation.html" class="small presentation-return" hidden>Back to presentation</a>
+
+                <p class="small muted text-right">
+                    No account or bank connection required.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <div id="app" class="app-shell" hidden>
+
+        <aside class="sidebar">
+
+            <a class="brand" href="#overview">
+                <img src="assets/logo.svg" alt="">
+                <span class="brand-name">forespend<span>.</span></span>
+            </a>
+
+            <div>
+
+                <p class="nav-label">Workspace</p>
+
+                <nav id="desktop-nav"
+                     class="nav-list"
+                     aria-label="Main navigation"></nav>
+
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <p class="nav-label">Preferences</p>
+
+                <nav id="secondary-nav"
+                     class="nav-list"
+                     aria-label="Preferences"></nav>
+
+                <div class="sidebar-note">
+
+                    <strong>Forespend</strong>
+
+                    <p>See the impact before you spend.</p>
+
+                    <p>Your data stays in this browser.</p>
+
+                    <a href="index.html">About this project</a>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <div class="workspace">
+
+            <header class="topbar">
+
+                <a class="brand mobile-brand" href="#overview">
+
+                    <img src="assets/logo.svg" alt="">
+
+                    <span class="brand-name">
+                        forespend<span>.</span>
+                    </span>
+
+                </a>
+
+                <div class="breadcrumb">
+
+                    
+                    <strong id="current-page">Overview</strong>
+
+                </div>
+
+                <div class="topbar-actions">
+
+                    <a href="presentation.html" class="btn btn-secondary btn-small presentation-return" hidden>Back to presentation</a>
+
+                    <button id="demo-indicator"
+                            class="badge badge-orange"
+                            type="button"
+                            data-action="real"
+                            hidden>
+
+                        Exit demo
+
+                    </button>
+
+                    <button id="privacy-button"
+                            type="button"
+                            class="icon-btn"
+                            data-action="privacy"
+                            aria-label="Toggle private mode"
+                            aria-pressed="false"></button>
+
+                    <button id="theme-button"
+                            type="button"
+                            class="icon-btn"
+                            data-action="theme"
+                            aria-label="Change color theme"></button>
+
+                    <button id="settings-button"
+                            type="button"
+                            class="icon-btn"
+                            data-action="settings"
+                            aria-label="Settings"></button>
+
+                </div>
+
+            </header>
+
+            <main id="page" class="page" tabindex="-1"></main>
+            <footer class="workspace-footer" aria-label="Project links">
+                <a href="index.html" class="mobile-project-link">Project website</a>
+                <a href="presentation.html">Presentation</a>
+            </footer>
+
+        </div>
+
+        <nav id="mobile-nav"
+             class="mobile-nav"
+             aria-label="Mobile navigation"></nav>
+
+    </div>
+
+    <dialog id="modal" aria-labelledby="modal-title">
+
+        <div class="dialog-header">
+
+            <h2 id="modal-title"></h2>
+
+            <button class="icon-btn"
+                    type="button"
+                    data-action="close-modal"
+                    aria-label="Close dialog">
+
+                &#215;
+
+            </button>
+
+        </div>
+
+        <div id="modal-content"></div>
+
+    </dialog>
+
+    <div id="toasts"
+         class="toast-container"
+         role="status"
+         aria-live="polite"></div>
+
+    <input type="file"
+           id="backup-input"
+           accept=".json,application/json"
+           hidden>
+
+    <noscript>
+        Forespend requires JavaScript to calculate your financial plan.
+    </noscript>
+
+    <div id="startup-error"
+         class="alert alert-danger"
+         role="alert"
+         hidden></div>
+
+    <script type="module">
+
+        import('./js/app.js').catch(error => {
+            const message = document.getElementById('startup-error');
+
+            message.textContent =
+                'Could not start Forespend. Open the site with a local server. ' + error.message;
+
+            message.hidden = false;
+
+            console.error(error);
+        });
+
+    </script>
+
+</body>
+</html>
