@@ -12,6 +12,7 @@ import {
 
 import { today, toCents } from '../utils.js';
 import { downloadBackup } from '../storage.js';
+import { loadPresentationPlan } from '../presentation.js';
 import { $, toast, saved } from './helpers.js';
 import { navigate } from './navigation.js';
 
@@ -55,7 +56,7 @@ function updateDisplay(changes) {
 }
 
 export function bindEvents(render) {
-    document.addEventListener('click', event => {
+    document.addEventListener('click', async event => {
         if (event.target.closest('#skip-content')) {
             event.preventDefault();
             $('page').focus();
@@ -149,6 +150,25 @@ export function bindEvents(render) {
                 }
 
                 downloadBackup(getState());
+            }
+
+            if (action === 'load-presentation') {
+                button.disabled = true;
+                try {
+                    const text = await loadPresentationPlan();
+                    if (!button.isConnected || button.closest('[hidden]') || $('modal').open) return;
+
+                    const replace = getState().initialized || $('setup-balance').value ||
+                        !$('setup-recovery').hidden;
+                    if (replace && !confirm('Replace your regular plan, goals and scenarios with presentation data? Your demo data will stay the same.')) return;
+
+                    importData(text, 'real');
+                    clearWorkspaceUI();
+                    navigate('overview');
+                    saved('Presentation data loaded.');
+                } finally {
+                    button.disabled = false;
+                }
             }
 
             if (action === 'import') {

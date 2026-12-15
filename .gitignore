@@ -2,3 +2,4 @@
 __MACOSX/
 *.zip
 forespend-presentation-plan.json
+!/assets/forespend-presentation-plan.json

@@ -1,0 +1,2060 @@
+{
+  "version": 1,
+  "initialized": true,
+  "plan": {
+    "startDate": "2026-12-14",
+    "openingBalance": 125000,
+    "dailyExpense": 1500,
+    "reserve": 40000,
+    "transactions": [
+      {
+        "id": "pay",
+        "title": "Paycheck",
+        "type": "income",
+        "amount": 115000,
+        "date": "2026-12-18",
+        "category": "Income",
+        "status": "planned",
+        "certainty": "confirmed",
+        "recurrence": {
+          "frequency": "biweekly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "side",
+        "title": "Tutoring income",
+        "type": "income",
+        "amount": 12000,
+        "date": "2026-12-23",
+        "category": "Income",
+        "status": "planned",
+        "certainty": "expected",
+        "recurrence": {
+          "frequency": "weekly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "refund",
+        "title": "Textbook resale",
+        "type": "income",
+        "amount": 8500,
+        "date": "2026-12-28",
+        "category": "Income",
+        "status": "planned",
+        "certainty": "expected"
+      },
+      {
+        "id": "rent",
+        "title": "Rent",
+        "type": "bill",
+        "amount": 90000,
+        "date": "2027-01-01",
+        "category": "Housing",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "groceries",
+        "title": "Groceries",
+        "type": "expense",
+        "amount": 6500,
+        "date": "2026-12-15",
+        "category": "Food",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "weekly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "transit",
+        "title": "Transportation",
+        "type": "expense",
+        "amount": 2000,
+        "date": "2026-12-16",
+        "category": "Transport",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "weekly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "phone",
+        "title": "Phone bill",
+        "type": "bill",
+        "amount": 4500,
+        "date": "2026-12-20",
+        "category": "Utilities",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "internet",
+        "title": "Internet",
+        "type": "bill",
+        "amount": 5000,
+        "date": "2027-01-05",
+        "category": "Utilities",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "electric",
+        "title": "Electricity",
+        "type": "bill",
+        "amount": 6500,
+        "date": "2027-01-08",
+        "category": "Utilities",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "gym",
+        "title": "Gym membership",
+        "type": "expense",
+        "amount": 2500,
+        "date": "2026-12-21",
+        "category": "Health",
+        "status": "planned",
+        "priority": "flexible",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "music",
+        "title": "Music subscription",
+        "type": "expense",
+        "amount": 1199,
+        "date": "2026-12-22",
+        "category": "Subscriptions",
+        "status": "planned",
+        "priority": "flexible",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "stream",
+        "title": "Streaming subscription",
+        "type": "expense",
+        "amount": 1799,
+        "date": "2026-12-27",
+        "category": "Subscriptions",
+        "status": "planned",
+        "priority": "flexible",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "cloud",
+        "title": "Cloud storage",
+        "type": "expense",
+        "amount": 299,
+        "date": "2027-01-03",
+        "category": "Subscriptions",
+        "status": "planned",
+        "priority": "flexible",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "gift",
+        "title": "Holiday gifts",
+        "type": "expense",
+        "amount": 16000,
+        "date": "2026-12-17",
+        "category": "Shopping",
+        "status": "planned",
+        "priority": "flexible"
+      },
+      {
+        "id": "dinner",
+        "title": "Dinner with friends",
+        "type": "expense",
+        "amount": 4500,
+        "date": "2026-12-19",
+        "category": "Food",
+        "status": "planned",
+        "priority": "flexible"
+      },
+      {
+        "id": "trip",
+        "title": "Weekend trip",
+        "type": "expense",
+        "amount": 12500,
+        "date": "2026-12-26",
+        "category": "Travel",
+        "status": "planned",
+        "priority": "flexible"
+      },
+      {
+        "id": "books",
+        "title": "Textbooks",
+        "type": "expense",
+        "amount": 18000,
+        "date": "2027-01-04",
+        "category": "Education",
+        "status": "planned",
+        "priority": "essential"
+      },
+      {
+        "id": "insurance",
+        "title": "Renters insurance",
+        "type": "bill",
+        "amount": 1500,
+        "date": "2027-01-10",
+        "category": "Housing",
+        "status": "planned",
+        "priority": "essential",
+        "recurrence": {
+          "frequency": "monthly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "savings",
+        "title": "Travel savings",
+        "type": "savings",
+        "amount": 5000,
+        "date": "2026-12-19",
+        "category": "Savings",
+        "status": "planned",
+        "priority": "flexible",
+        "recurrence": {
+          "frequency": "biweekly",
+          "interval": 1
+        }
+      },
+      {
+        "id": "paid",
+        "title": "Laundry",
+        "type": "expense",
+        "amount": 1200,
+        "date": "2026-12-13",
+        "category": "Other",
+        "status": "paid",
+        "priority": "flexible",
+        "note": "Already reflected in starting balance"
+      },
+      {
+        "id": "skipped",
+        "title": "Movie night",
+        "type": "expense",
+        "amount": 2500,
+        "date": "2026-12-16",
+        "category": "Entertainment",
+        "status": "skipped",
+        "priority": "flexible"
+      }
+    ]
+  },
+  "settings": {
+    "currency": "USD",
+    "theme": "system",
+    "horizon": 30,
+    "includeExpected": true,
+    "privateMode": false
+  },
+  "goals": [
+    {
+      "id": "emergency",
+      "title": "Emergency fund",
+      "target": 200000,
+      "saved": 120000,
+      "date": "2027-06-14"
+    },
+    {
+      "id": "laptop",
+      "title": "New laptop",
+      "target": 150000,
+      "saved": 45000,
+      "date": "2027-05-14"
+    },
+    {
+      "id": "travel",
+      "title": "Summer trip",
+      "target": 120000,
+      "saved": 30000,
+      "date": "2027-04-14"
+    },
+    {
+      "id": "course",
+      "title": "Online course",
+      "target": 25000,
+      "saved": 25000,
+      "date": "2027-01-20"
+    },
+    {
+      "id": "camera",
+      "title": "Camera",
+      "target": 95000,
+      "saved": 10000,
+      "date": "2027-01-14"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "eb5d62b8-20f5-4903-a183-0bcba6d8d905",
+      "name": "New headphones",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 1500,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          },
+          {
+            "id": "b4a16a09-bb44-4af1-87aa-baeeb27ba2ea",
+            "title": "Headphones",
+            "type": "expense",
+            "amount": 13000,
+            "date": "2026-12-14",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eee2a070-83a4-48c5-9ae4-04553e876494",
+      "name": "New phone",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 1500,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          },
+          {
+            "id": "116e74f4-4ea3-48be-a8c7-453d55b11792",
+            "title": "New phone",
+            "type": "expense",
+            "amount": 86000,
+            "date": "2026-12-14",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f015d353-6cef-4014-84f4-1ce6dbcff52a",
+      "name": "Delayed paycheck + repair",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 2000,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            },
+            "overrides": {
+              "2026-12-18": {
+                "date": "2026-12-25"
+              }
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          },
+          {
+            "id": "eb5d3b1e-1140-450b-8fa0-4710cbcf3524",
+            "title": "Unexpected expense",
+            "type": "expense",
+            "amount": 40000,
+            "date": "2026-12-14",
+            "category": "Other",
+            "status": "planned",
+            "priority": "essential"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ab0a1319-d98c-4bc6-9e44-cc4679b47f85",
+      "name": "Lower daily spending",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 1000,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e8d3d447-092f-474b-b385-f561e29500fc",
+      "name": "New tablet",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 1500,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          },
+          {
+            "id": "8868bfc6-b066-4377-8ed6-05a599a85771",
+            "title": "Tablet",
+            "type": "expense",
+            "amount": 45000,
+            "date": "2026-12-14",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "29e164ff-2ffc-4467-ac2e-57c6eee54e18",
+      "name": "Tablet with reduced spending",
+      "baseSignature": "{\"startDate\":\"2026-12-14\",\"openingBalance\":125000,\"dailyExpense\":1500,\"reserve\":40000,\"transactions\":[{\"id\":\"pay\",\"title\":\"Paycheck\",\"type\":\"income\",\"amount\":115000,\"date\":\"2026-12-18\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"confirmed\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"side\",\"title\":\"Tutoring income\",\"type\":\"income\",\"amount\":12000,\"date\":\"2026-12-23\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"refund\",\"title\":\"Textbook resale\",\"type\":\"income\",\"amount\":8500,\"date\":\"2026-12-28\",\"category\":\"Income\",\"status\":\"planned\",\"certainty\":\"expected\"},{\"id\":\"rent\",\"title\":\"Rent\",\"type\":\"bill\",\"amount\":90000,\"date\":\"2027-01-01\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"groceries\",\"title\":\"Groceries\",\"type\":\"expense\",\"amount\":6500,\"date\":\"2026-12-15\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"transit\",\"title\":\"Transportation\",\"type\":\"expense\",\"amount\":2000,\"date\":\"2026-12-16\",\"category\":\"Transport\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"weekly\",\"interval\":1}},{\"id\":\"phone\",\"title\":\"Phone bill\",\"type\":\"bill\",\"amount\":4500,\"date\":\"2026-12-20\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"internet\",\"title\":\"Internet\",\"type\":\"bill\",\"amount\":5000,\"date\":\"2027-01-05\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"electric\",\"title\":\"Electricity\",\"type\":\"bill\",\"amount\":6500,\"date\":\"2027-01-08\",\"category\":\"Utilities\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gym\",\"title\":\"Gym membership\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-21\",\"category\":\"Health\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"music\",\"title\":\"Music subscription\",\"type\":\"expense\",\"amount\":1199,\"date\":\"2026-12-22\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"stream\",\"title\":\"Streaming subscription\",\"type\":\"expense\",\"amount\":1799,\"date\":\"2026-12-27\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"cloud\",\"title\":\"Cloud storage\",\"type\":\"expense\",\"amount\":299,\"date\":\"2027-01-03\",\"category\":\"Subscriptions\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"gift\",\"title\":\"Holiday gifts\",\"type\":\"expense\",\"amount\":16000,\"date\":\"2026-12-17\",\"category\":\"Shopping\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"dinner\",\"title\":\"Dinner with friends\",\"type\":\"expense\",\"amount\":4500,\"date\":\"2026-12-19\",\"category\":\"Food\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"trip\",\"title\":\"Weekend trip\",\"type\":\"expense\",\"amount\":12500,\"date\":\"2026-12-26\",\"category\":\"Travel\",\"status\":\"planned\",\"priority\":\"flexible\"},{\"id\":\"books\",\"title\":\"Textbooks\",\"type\":\"expense\",\"amount\":18000,\"date\":\"2027-01-04\",\"category\":\"Education\",\"status\":\"planned\",\"priority\":\"essential\"},{\"id\":\"insurance\",\"title\":\"Renters insurance\",\"type\":\"bill\",\"amount\":1500,\"date\":\"2027-01-10\",\"category\":\"Housing\",\"status\":\"planned\",\"priority\":\"essential\",\"recurrence\":{\"frequency\":\"monthly\",\"interval\":1}},{\"id\":\"savings\",\"title\":\"Travel savings\",\"type\":\"savings\",\"amount\":5000,\"date\":\"2026-12-19\",\"category\":\"Savings\",\"status\":\"planned\",\"priority\":\"flexible\",\"recurrence\":{\"frequency\":\"biweekly\",\"interval\":1}},{\"id\":\"paid\",\"title\":\"Laundry\",\"type\":\"expense\",\"amount\":1200,\"date\":\"2026-12-13\",\"category\":\"Other\",\"status\":\"paid\",\"priority\":\"flexible\",\"note\":\"Already reflected in starting balance\"},{\"id\":\"skipped\",\"title\":\"Movie night\",\"type\":\"expense\",\"amount\":2500,\"date\":\"2026-12-16\",\"category\":\"Entertainment\",\"status\":\"skipped\",\"priority\":\"flexible\"}]}",
+      "plan": {
+        "startDate": "2026-12-14",
+        "openingBalance": 125000,
+        "dailyExpense": 1263,
+        "reserve": 40000,
+        "transactions": [
+          {
+            "id": "pay",
+            "title": "Paycheck",
+            "type": "income",
+            "amount": 115000,
+            "date": "2026-12-18",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "confirmed",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "side",
+            "title": "Tutoring income",
+            "type": "income",
+            "amount": 12000,
+            "date": "2026-12-23",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "refund",
+            "title": "Textbook resale",
+            "type": "income",
+            "amount": 8500,
+            "date": "2026-12-28",
+            "category": "Income",
+            "status": "planned",
+            "certainty": "expected"
+          },
+          {
+            "id": "rent",
+            "title": "Rent",
+            "type": "bill",
+            "amount": 90000,
+            "date": "2027-01-01",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "groceries",
+            "title": "Groceries",
+            "type": "expense",
+            "amount": 6500,
+            "date": "2026-12-15",
+            "category": "Food",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "transit",
+            "title": "Transportation",
+            "type": "expense",
+            "amount": 2000,
+            "date": "2026-12-16",
+            "category": "Transport",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "phone",
+            "title": "Phone bill",
+            "type": "bill",
+            "amount": 4500,
+            "date": "2026-12-20",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "internet",
+            "title": "Internet",
+            "type": "bill",
+            "amount": 5000,
+            "date": "2027-01-05",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "electric",
+            "title": "Electricity",
+            "type": "bill",
+            "amount": 6500,
+            "date": "2027-01-08",
+            "category": "Utilities",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gym",
+            "title": "Gym membership",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-21",
+            "category": "Health",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "music",
+            "title": "Music subscription",
+            "type": "expense",
+            "amount": 1199,
+            "date": "2026-12-22",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "stream",
+            "title": "Streaming subscription",
+            "type": "expense",
+            "amount": 1799,
+            "date": "2026-12-27",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "cloud",
+            "title": "Cloud storage",
+            "type": "expense",
+            "amount": 299,
+            "date": "2027-01-03",
+            "category": "Subscriptions",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "gift",
+            "title": "Holiday gifts",
+            "type": "expense",
+            "amount": 16000,
+            "date": "2026-12-17",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "dinner",
+            "title": "Dinner with friends",
+            "type": "expense",
+            "amount": 4500,
+            "date": "2026-12-19",
+            "category": "Food",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "trip",
+            "title": "Weekend trip",
+            "type": "expense",
+            "amount": 12500,
+            "date": "2026-12-26",
+            "category": "Travel",
+            "status": "planned",
+            "priority": "flexible"
+          },
+          {
+            "id": "books",
+            "title": "Textbooks",
+            "type": "expense",
+            "amount": 18000,
+            "date": "2027-01-04",
+            "category": "Education",
+            "status": "planned",
+            "priority": "essential"
+          },
+          {
+            "id": "insurance",
+            "title": "Renters insurance",
+            "type": "bill",
+            "amount": 1500,
+            "date": "2027-01-10",
+            "category": "Housing",
+            "status": "planned",
+            "priority": "essential",
+            "recurrence": {
+              "frequency": "monthly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "savings",
+            "title": "Travel savings",
+            "type": "savings",
+            "amount": 5000,
+            "date": "2026-12-19",
+            "category": "Savings",
+            "status": "planned",
+            "priority": "flexible",
+            "recurrence": {
+              "frequency": "biweekly",
+              "interval": 1
+            }
+          },
+          {
+            "id": "paid",
+            "title": "Laundry",
+            "type": "expense",
+            "amount": 1200,
+            "date": "2026-12-13",
+            "category": "Other",
+            "status": "paid",
+            "priority": "flexible",
+            "note": "Already reflected in starting balance"
+          },
+          {
+            "id": "skipped",
+            "title": "Movie night",
+            "type": "expense",
+            "amount": 2500,
+            "date": "2026-12-16",
+            "category": "Entertainment",
+            "status": "skipped",
+            "priority": "flexible"
+          },
+          {
+            "id": "8868bfc6-b066-4377-8ed6-05a599a85771",
+            "title": "Tablet",
+            "type": "expense",
+            "amount": 45000,
+            "date": "2026-12-14",
+            "category": "Shopping",
+            "status": "planned",
+            "priority": "flexible"
+          }
+        ]
+      }
+    }
+  ]
+}

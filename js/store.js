@@ -68,22 +68,23 @@ export function subscribe(listener) {
     return () => listeners.delete(listener);
 }
 
-function commit(next, replacing = false) {
-    if (stale.has(mode)) throw new Error(warnings[mode]);
+function commit(next, replacing = false, target = mode) {
+    if (stale.has(target)) throw new Error(warnings[target]);
 
     const text = serializeData(next);
     try {
-        saveData(text, mode);
-        warnings[mode] = null;
+        saveData(text, target);
+        warnings[target] = null;
     } catch (error) {
         // Never discard the existing workspace after a failed restore or reset.
         if (replacing) throw new Error('Could not save the replacement. Your previous plan is unchanged.');
-        warnings[mode] = error.message;
+        warnings[target] = error.message;
     }
 
-    states[mode] = next;
-    blocked[mode] = false;
-    notify();
+    states[target] = next;
+    blocked[target] = false;
+    if (target === mode) notify();
+    else setMode(target);
 }
 
 export function updateState(change) {
@@ -163,10 +164,10 @@ export function resetData() {
     commit(mode === 'demo' ? createDemoData() : createEmptyData(), true);
 }
 
-export function importData(text) {
+export function importData(text, target = mode) {
     const next = parseBackup(text);
     if (!next.initialized) throw new Error('This backup has no active plan.');
-    commit(next, true);
+    commit(next, true, target);
 }
 
 // Changes in another tab should not be overwritten by an older copy.

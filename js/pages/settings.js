@@ -165,6 +165,16 @@ export function renderSettings(state) {
 
                 <div class="setting-row">
                     <div>
+                        <strong>Presentation data</strong>
+                        <p>Load the sample plan into your regular workspace.</p>
+                    </div>
+
+                    <button type="button" class="btn btn-secondary"
+                            data-action="load-presentation">Load presentation data</button>
+                </div>
+
+                <div class="setting-row">
+                    <div>
                         <strong>Demo mode</strong>
                         <p>Explore Forespend without changing your real plan.</p>
                     </div>
